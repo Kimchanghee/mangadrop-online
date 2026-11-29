@@ -17,7 +17,7 @@ product:
   provider: coupang
   url: https://link.coupang.com/a/i2S3YVbkZw
   landingHost: www.coupang.com
-  verifiedAt: "2026-11-28T10:31:37Z"
+  verifiedAt: "2026-11-29T04:02:42Z"
   evidence: src/content/posts/_evidence/yotsuba-16-single-volume-vs-goods-box-ebook-check.md
   box:
     label: 16권 낱권

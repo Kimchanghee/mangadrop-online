@@ -99,3 +99,5 @@
 | dragonball-newedition-1-42-print-vs-ebook-check | pick | queued | 드래곤볼 신장판 1~42권, 종이책 세트와 전자책 구분하기 | SHOP 2026-11-28 13:00; six inspected photos; publication pending |
 
 | yotsuba-16-single-volume-vs-goods-box-ebook-check | pick | queued | 요츠바랑! 16 낱권, 한정판·박스와 어떻게 다를까? | SHOP 2026-11-28 19:20; six inspected blank-cover photos; publication pending |
+
+| frieren-volume1-paper-edition-vs-ebook-check | pick | queued | 장송의 프리렌 1권, 같은 제목이면 같은 판본일까요? | SHOP 2026-11-29 13:00; six inspected photos; publication pending |

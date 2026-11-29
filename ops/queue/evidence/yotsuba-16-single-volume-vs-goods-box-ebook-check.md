@@ -12,3 +12,6 @@ YES24 요츠바랑! 16 | https://www.yes24.com/product/goods/162096880
 
 ISBN 9791142332876 and 256 pages agree across sources; size/weight/date values differ between retailers and are omitted. YES24 separately lists 16 goods limited edition, 1-16 box set, 1-14 + rest-day bundle and eBook; Aladin/Kyobo list eBook. Captures: _mac/shop/20261128-1920/mg-source-*.txt, candidate-yotsuba16*.txt.
 Publisher/retailer cover used only as proportion reference; no artwork reproduction. All chosen originals individually inspected via read_file; no fake use, reviews, performance, prices or stock claims.
+
+
+SHOP 20261129-1300 native recheck 2026-11-29T04:02:42.935Z: 요츠바랑! 16 | 9157674561 - 26971709333; enabled buy observed. Ordinary source https://www.coupang.com/vp/products/9157674561?itemId=26971709333&vendorItemId=93942885403. Own affiliate never opened. Capture rebuild-202610/_mac/shop/20261129-1300/yotsuba-16-single-volume-vs-goods-box-ebook-check-main-fresh.txt.
