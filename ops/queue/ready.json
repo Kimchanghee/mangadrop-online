@@ -26,6 +26,8 @@
     "verifiedAt": "2026-12-01T04:08:22Z",
     "creatorSessionId": "agy:20261201-1300",
     "owner": "gemini",
-    "slot": "20261201-1300-shop"
+    "slot": "20261201-1300-shop",
+    "dryRunPassedAt": "2026-12-01T04:32:35.561Z",
+    "dryRunReceipt": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/bridge/results/20261201-1300-shop-mg-dryrun2.json"
   }
 ]
