@@ -101,3 +101,5 @@
 | yotsuba-16-single-volume-vs-goods-box-ebook-check | pick | queued | 요츠바랑! 16 낱권, 한정판·박스와 어떻게 다를까? | SHOP 2026-11-28 19:20; six inspected blank-cover photos; publication pending |
 
 | frieren-volume1-paper-edition-vs-ebook-check | pick | queued | 장송의 프리렌 1권, 같은 제목이면 같은 판본일까요? | SHOP 2026-11-29 13:00; six inspected photos; publication pending |
+
+| sakamoto-days-27-single-volume-isbn-edition-check | pick | queued | 사카모토 데이즈 27권 낱권, 특전판과 어떻게 구분할까? | SHOP 2026-12-01 13:00 (owner gemini); six inspected blank-cover chatgpt-web photos; buy-now; coupangChannel mangadrop; publication pending |
