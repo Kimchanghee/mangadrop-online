@@ -105,3 +105,5 @@
 | sakamoto-days-27-single-volume-isbn-edition-check | pick | queued | 사카모토 데이즈 27권 낱권, 특전판과 어떻게 구분할까? | SHOP 2026-12-01 13:00 (owner gemini); six inspected blank-cover chatgpt-web photos; buy-now; coupangChannel mangadrop; publication pending |
 
 | oshinoko-16-special-edition-isbn-contents-check | pick | queued | 최애의 아이 16권 특별판, 일반판과 구성·크기가 어떻게 다를까? | SHOP 2026-12-01 19:20 (owner gemini); six inspected no-artwork gemini-web photos; buy-now; coupangChannel mangadrop; publication pending |
+
+| dandadan-22-special-edition-isbn-contents-check | pick | queued | 단다단 22권 특별판, 일반판과 굿즈 구성·ISBN이 어떻게 다를까? | SHOP 2026-12-02 13:00 (owner gemini); six inspected no-artwork chatgpt-web photos; buy-now; coupangChannel mangadrop; publication pending |
