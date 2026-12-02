@@ -28,6 +28,8 @@
     "creatorSessionId": "agy:20261202-1300",
     "owner": "gemini",
     "slot": "20261202-1300-shop",
-    "imageProvider": "chatgpt-web"
+    "imageProvider": "chatgpt-web",
+    "dryRunPassedAt": "2026-12-02T04:26:16.426Z",
+    "dryRunReceipt": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/bridge/results/20261202-1300-shop-mg-dryrun2.json"
   }
 ]
