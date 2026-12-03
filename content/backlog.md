@@ -108,4 +108,4 @@
 
 | dandadan-22-special-edition-isbn-contents-check | pick | queued | 단다단 22권 특별판, 일반판과 굿즈 구성·ISBN이 어떻게 다를까? | SHOP 2026-12-02 13:00 (owner gemini); six inspected no-artwork chatgpt-web photos; buy-now; coupangChannel mangadrop; publication pending |
 
-| yomi-no-tsugai-12-special-edition-isbn-contents-check | pick | queued | 황천의 츠가이 12권 특별판, 일반(더블특전)판과 구성·ISBN이 어떻게 다를까? | SHOP 2026-12-03 13:00 (owner claude, takeover claude_from_gemini); six inspected no-artwork chatgpt-web photos; buy-now; coupangChannel mangadrop; publication pending |
+| yomi-no-tsugai-12-special-edition-isbn-contents-check | pick | queued | 황천의 츠가이 12권 특별판, 더블특전판과 구성이 어떻게 다를까? | SHOP 2026-12-03 13:00 (owner claude, takeover claude_from_gemini); six inspected no-artwork chatgpt-web photos; buy-now; coupangChannel mangadrop; publication pending |

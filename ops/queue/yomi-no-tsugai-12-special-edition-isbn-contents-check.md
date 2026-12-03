@@ -1,5 +1,5 @@
 ---
-title: "황천의 츠가이 12권 특별판, 일반(더블특전)판과 구성·ISBN이 어떻게 다를까?"
+title: "황천의 츠가이 12권 특별판, 더블특전판과 구성이 어떻게 다를까?"
 slug: "yomi-no-tsugai-12-special-edition-isbn-contents-check"
 format: "collector-v2"
 question: "황천의 츠가이 12권 특별판에는 어떤 굿즈가 들어 있고, 같은 날 나온 더블특전판과 주문 화면에서 어떻게 구분할까요?"
