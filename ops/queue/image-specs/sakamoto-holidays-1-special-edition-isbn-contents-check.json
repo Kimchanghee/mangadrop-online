@@ -1,0 +1,55 @@
+{
+  "slug": "sakamoto-holidays-1-special-edition-isbn-contents-check",
+  "manuscript": "ops/queue/sakamoto-holidays-1-special-edition-isbn-contents-check.md",
+  "imageProvider": "chatgpt-web",
+  "jobs": [
+    {
+      "name": "mg-hero.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/mg/mg-hero.png",
+      "sha256": "c57f87258c927be318482b97c3c0955ef4c90020534bbef9998e2eacb07e0441",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-goods.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/mg/mg-goods.png",
+      "sha256": "f06db4569e2953506454cba85a6cfdf6d77d14680ef36d70110a893264225879",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-compare.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/mg/mg-compare.png",
+      "sha256": "b99d08d62fc64f8810907630ff175bc2e6239641184ba44ab48c50450658f501",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-shelf.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/mg/mg-shelf.png",
+      "sha256": "f99d37be97e212accccd352fc5e36052bc33abd1bff231f3aff2d0a1e92aab4d",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-tray.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/mg/mg-tray.png",
+      "sha256": "821471cc48febc566e59f1b8ad8bfd52bdeee2041202c64c2cb44e5ddcb6b385",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-corner.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/mg/mg-corner.png",
+      "sha256": "73b0122a8837cd9d5bf5c2c477acac6af010dcf9fef176c9b88b7915bed9f82e",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    }
+  ]
+}

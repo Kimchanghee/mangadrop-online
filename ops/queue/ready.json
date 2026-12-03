@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "slug": "sakamoto-holidays-1-special-edition-isbn-contents-check",
+    "sourceURL": "https://www.coupang.com/vp/products/8777745106?itemId=25537391483&vendorItemId=92530652058",
+    "issuedURI": "https://link.coupang.com/a/jbbmfRZAk0",
+    "coupangChannel": "mangadrop",
+    "productTier": "buy-now",
+    "productName": "사카모토 홀리데이즈 1권 특별판",
+    "option": "한국어 / 1권 특별판 / 대원씨아이",
+    "verifyTokens": [
+      "사카모토 홀리데이즈 1권 특별판",
+      "8777745106 - 25537391483",
+      "9791142316753"
+    ],
+    "file": "ops/queue/sakamoto-holidays-1-special-edition-isbn-contents-check.md",
+    "manuscript": "ops/queue/sakamoto-holidays-1-special-edition-isbn-contents-check.md",
+    "evidence": "ops/queue/evidence/sakamoto-holidays-1-special-edition-isbn-contents-check.md",
+    "images": [
+      "ops/queue/images/sakamoto-holidays-1-special-edition-isbn-contents-check/mg-hero.webp",
+      "ops/queue/images/sakamoto-holidays-1-special-edition-isbn-contents-check/mg-goods.webp",
+      "ops/queue/images/sakamoto-holidays-1-special-edition-isbn-contents-check/mg-compare.webp",
+      "ops/queue/images/sakamoto-holidays-1-special-edition-isbn-contents-check/mg-shelf.webp",
+      "ops/queue/images/sakamoto-holidays-1-special-edition-isbn-contents-check/mg-tray.webp",
+      "ops/queue/images/sakamoto-holidays-1-special-edition-isbn-contents-check/mg-corner.webp"
+    ],
+    "preparedAt": "2026-12-03T11:43:34Z",
+    "verifiedAt": "2026-12-03T10:28:00Z",
+    "creatorSessionId": "claude-cli:20261203-1920",
+    "owner": "claude",
+    "slot": "20261203-1920-shop-makeup",
+    "imageProvider": "chatgpt-web"
+  }
+]
