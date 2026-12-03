@@ -33,6 +33,8 @@
     "creatorSessionId": "claude:20261203-1300",
     "owner": "claude",
     "slot": "20261203-1300-shop",
-    "imageProvider": "chatgpt-web"
+    "imageProvider": "chatgpt-web",
+    "dryRunPassedAt": "2026-12-03T04:21:00Z",
+    "dryRunReceipt": "rebuild-202610/_mac/bridge/results/20261203-1300-shop-mg-dryrun2.json"
   }
 ]
