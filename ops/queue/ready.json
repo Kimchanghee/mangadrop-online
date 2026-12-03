@@ -28,6 +28,7 @@
     "creatorSessionId": "claude-cli:20261203-1920",
     "owner": "claude",
     "slot": "20261203-1920-shop-makeup",
-    "imageProvider": "chatgpt-web"
+    "imageProvider": "chatgpt-web",
+    "dryRunPassedAt": "2026-12-03T11:44:24Z"
   }
 ]
