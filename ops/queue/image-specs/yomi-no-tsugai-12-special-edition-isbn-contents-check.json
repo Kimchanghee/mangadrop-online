@@ -1,0 +1,55 @@
+{
+  "slug": "yomi-no-tsugai-12-special-edition-isbn-contents-check",
+  "manuscript": "ops/queue/yomi-no-tsugai-12-special-edition-isbn-contents-check.md",
+  "imageProvider": "chatgpt-web",
+  "jobs": [
+    {
+      "name": "mg-hero.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1300/mg/mg-hero.png",
+      "sha256": "de4b3665ea1673e29a1b3536536d237e57f62e919941faaad925cd9820f411d4",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-contents.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1300/mg/mg-contents.png",
+      "sha256": "fcb3ed7d068f8e9501ef2b234bd7c61c053acc44097d52674edba28c6396e346",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-compare.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1300/mg/mg-compare.png",
+      "sha256": "b7630418367a3223cde1eacebfcbec6795c5ca04008941163f4c1cc43043a984",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-measure.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1300/mg/mg-measure.png",
+      "sha256": "867cf06b6327b4314c1009619ef3f52db3921133fe66645d4152b31ea14363d2",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-sleeve.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1300/mg/mg-sleeve.png",
+      "sha256": "ab7a5a88d105aafc9e2e1f87ac6e56090dc11cca38b73f706aedc979ed08734e",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-display.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1300/mg/mg-display.png",
+      "sha256": "3a6a1ba8e5c63e3e95ad6c1d80db4170d5637cec11d35765ebea51a194dcc73b",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    }
+  ]
+}
