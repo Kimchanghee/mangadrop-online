@@ -1,0 +1,55 @@
+{
+ "slug": "bluelock-1-single-volume-isbn-set-spinoff-check",
+ "manuscript": "ops/queue/bluelock-1-single-volume-isbn-set-spinoff-check.md",
+ "imageProvider": "chatgpt-web",
+ "jobs": [
+  {
+   "name": "bl-hero.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/m1.jpg",
+   "sha256": "c787c975622e6c96189ac133e9b73d1f116d2f212d004167c4c5374bc5da06ef",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  },
+  {
+   "name": "bl-shelf.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/m2.jpg",
+   "sha256": "3f0693c17d8a527ebacf82b40666fc2d4d2ee6e1aea601854ea91d797249f09d",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  },
+  {
+   "name": "bl-ruler.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/m3.jpg",
+   "sha256": "22fc7118753f1cabb0e59b7a25f972a4001bc9726c94892eeee934602414cb61",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  },
+  {
+   "name": "bl-box.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/m4.jpg",
+   "sha256": "93895729ce2797868ed6911536348869e2f8bcf5dc83dc8d2e6f3ce4983b705b",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  },
+  {
+   "name": "bl-sleeve.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/m5.jpg",
+   "sha256": "49ba43058d086b15e5f03671f249c77783a7ca5516fe3c343cbfffc12704f098",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  },
+  {
+   "name": "bl-corner.webp",
+   "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-makeup/m6.jpg",
+   "sha256": "ba60f8f0c9b615571343aa78215060b312873495a4aff52b3a6e3f18b9034973",
+   "width": 1280,
+   "verdict": "accepted_read_file",
+   "provider": "chatgpt-web"
+  }
+ ]
+}

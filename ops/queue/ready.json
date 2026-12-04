@@ -31,5 +31,38 @@
     "imageProvider": "genexis+chatgpt-web",
     "dryRunPassedAt": "2026-12-04T16:08:30Z",
     "dryRunReceipt": "rebuild-202610/_mac/bridge/results/20261204-1300mk-dry-md6.json"
+  },
+  {
+    "slug": "bluelock-1-single-volume-isbn-set-spinoff-check",
+    "file": "ops/queue/bluelock-1-single-volume-isbn-set-spinoff-check.md",
+    "manuscript": "ops/queue/bluelock-1-single-volume-isbn-set-spinoff-check.md",
+    "evidence": "ops/queue/evidence/bluelock-1-single-volume-isbn-set-spinoff-check.md",
+    "images": [
+      "ops/queue/images/bluelock-1-single-volume-isbn-set-spinoff-check/bl-hero.webp",
+      "ops/queue/images/bluelock-1-single-volume-isbn-set-spinoff-check/bl-shelf.webp",
+      "ops/queue/images/bluelock-1-single-volume-isbn-set-spinoff-check/bl-ruler.webp",
+      "ops/queue/images/bluelock-1-single-volume-isbn-set-spinoff-check/bl-box.webp",
+      "ops/queue/images/bluelock-1-single-volume-isbn-set-spinoff-check/bl-sleeve.webp",
+      "ops/queue/images/bluelock-1-single-volume-isbn-set-spinoff-check/bl-corner.webp"
+    ],
+    "preparedAt": "2026-12-04T16:25:00Z",
+    "verifiedAt": "2026-12-04T16:25:00Z",
+    "creatorSessionId": "claude-cli:20261204-1920",
+    "owner": "claude",
+    "slot": "20261204-1920-shop-makeup",
+    "imageProvider": "chatgpt-web",
+    "sourceURL": "https://www.coupang.com/vp/products/5138362750?itemId=7040966930&vendorItemId=87075116456",
+    "issuedURI": "https://link.coupang.com/a/jdfkqFTXhc",
+    "coupangChannel": "mangadrop",
+    "productTier": "core",
+    "productName": "블루 록 1",
+    "option": "한국어 / 1권 낱권 / 학산문화사",
+    "verifyTokens": [
+      "블루 록 1",
+      "5138362750 - 7040966930",
+      "9791168769250"
+    ],
+    "dryRunPassedAt": "2026-12-04T16:32:43Z",
+    "dryRunReceipt": "local node/pwsh dry run (claude CLI 20261204-1920 makeup), gate pass"
   }
 ]

@@ -112,3 +112,4 @@
 | sakamoto-holidays-1-special-edition-isbn-contents-check | pick | queued | 사카모토 홀리데이즈 1권 특별판, 일반판과 구성이 어떻게 다를까? | SHOP 2026-12-03 19:20 makeup (owner claude, takeover claude_from_gemini); inspected chatgpt-web photos; buy-now; coupangChannel mangadrop |
 
 | doraemon-50th-special-1-booklet-double-cover-check | pick | queued | 도라에몽 50주년 스페셜판 1권, 소책자가 들어 있을까? | SHOP 2026-12-04 13:00 makeup (owner claude); inspected blank-cover photos; productTier core; coupangChannel mangadrop |
+| bluelock-1-single-volume-isbn-set-spinoff-check | pick | queued | 블루 록 1권 낱권, 세트·외전과 어떻게 구분할까요? | SHOP 2026-12-04 19:20 makeup (owner claude); inspected blank-cover photos; productTier core; coupangChannel mangadrop |
