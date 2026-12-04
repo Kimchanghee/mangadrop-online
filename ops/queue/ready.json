@@ -28,6 +28,8 @@
     "creatorSessionId": "claude-cli:20261204-1300",
     "owner": "claude",
     "slot": "20261204-1300-shop-makeup",
-    "imageProvider": "genexis+chatgpt-web"
+    "imageProvider": "genexis+chatgpt-web",
+    "dryRunPassedAt": "2026-12-04T16:08:30Z",
+    "dryRunReceipt": "rebuild-202610/_mac/bridge/results/20261204-1300mk-dry-md6.json"
   }
 ]
