@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "slug": "doraemon-50th-special-1-booklet-double-cover-check",
+    "sourceURL": "https://www.coupang.com/vp/products/8923529247?itemId=26078713796&vendorItemId=93051509076",
+    "issuedURI": "https://link.coupang.com/a/jcQpdw2qpo",
+    "coupangChannel": "mangadrop",
+    "productTier": "core",
+    "productName": "도라에몽 50주년 기념 스페셜판 1",
+    "option": "한국어 / 1권 낱권 / 대원씨아이",
+    "verifyTokens": [
+      "도라에몽 50주년 기념 스페셜판 1",
+      "8923529247 - 26078713796",
+      "9791142320323"
+    ],
+    "file": "ops/queue/doraemon-50th-special-1-booklet-double-cover-check.md",
+    "manuscript": "ops/queue/doraemon-50th-special-1-booklet-double-cover-check.md",
+    "evidence": "ops/queue/evidence/doraemon-50th-special-1-booklet-double-cover-check.md",
+    "images": [
+      "ops/queue/images/doraemon-50th-special-1-booklet-double-cover-check/dr-hero.webp",
+      "ops/queue/images/doraemon-50th-special-1-booklet-double-cover-check/dr-unbox.webp",
+      "ops/queue/images/doraemon-50th-special-1-booklet-double-cover-check/dr-tray.webp",
+      "ops/queue/images/doraemon-50th-special-1-booklet-double-cover-check/dr-shelf.webp",
+      "ops/queue/images/doraemon-50th-special-1-booklet-double-cover-check/dr-ruler.webp",
+      "ops/queue/images/doraemon-50th-special-1-booklet-double-cover-check/dr-corner.webp"
+    ],
+    "preparedAt": "2026-12-04T16:05:00Z",
+    "verifiedAt": "2026-12-04T15:57:40Z",
+    "creatorSessionId": "claude-cli:20261204-1300",
+    "owner": "claude",
+    "slot": "20261204-1300-shop-makeup",
+    "imageProvider": "genexis+chatgpt-web"
+  }
+]

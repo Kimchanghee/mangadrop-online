@@ -1,0 +1,55 @@
+{
+  "slug": "doraemon-50th-special-1-booklet-double-cover-check",
+  "manuscript": "ops/queue/doraemon-50th-special-1-booklet-double-cover-check.md",
+  "imageProvider": "genexis+chatgpt-web",
+  "jobs": [
+    {
+      "name": "dr-hero.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-recovery/manga-existing-hero.png",
+      "sha256": "b8363b9fc04be08acbd46fc5540182586cb73bcdcf7d189cad281cc8ac200471",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "dr-unbox.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1300-makeup/m6.png",
+      "sha256": "fc317c3a08e38ad4a7fc025b30d967ac24cfd7b1bebbae65d9b7d148a30424af",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "dr-tray.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-recovery/m4.png",
+      "sha256": "aec5944179000dacfc740b2fda06371f054744b299a150b38767c8855bbc03e0",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "genexis"
+    },
+    {
+      "name": "dr-shelf.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-recovery/m2.png",
+      "sha256": "5606d5b26eacc63b66d3a1b4174432f8d115e75b3abc849847b53e78fd8b651b",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "genexis"
+    },
+    {
+      "name": "dr-ruler.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-recovery/m3.png",
+      "sha256": "aa242a47e7da21cae027fb07490005d82245d1323948119064be4dcf1b389aad",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "genexis"
+    },
+    {
+      "name": "dr-corner.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1920-recovery/m5.png",
+      "sha256": "808a2f5366ee76112298e871fca37a373813fb6a70796dd5935fb662361963d6",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "genexis"
+    }
+  ]
+}
