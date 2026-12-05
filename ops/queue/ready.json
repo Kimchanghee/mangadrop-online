@@ -1,5 +1,36 @@
 [
   {
+    "slug": "aot-1-single-volume-isbn-spinoff-novel-check",
+    "file": "ops/queue/aot-1-single-volume-isbn-spinoff-novel-check.md",
+    "manuscript": "ops/queue/aot-1-single-volume-isbn-spinoff-novel-check.md",
+    "evidence": "ops/queue/evidence/aot-1-single-volume-isbn-spinoff-novel-check.md",
+    "images": [
+      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-hero.webp",
+      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-three.webp",
+      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-sets.webp",
+      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-ruler.webp",
+      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-unbox.webp",
+      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-curtain.webp"
+    ],
+    "preparedAt": "2026-12-05T04:20:00Z",
+    "verifiedAt": "2026-12-05T04:12:00Z",
+    "creatorSessionId": "2026-12-05_H2clxl1drTex2Fpi",
+    "owner": "claude",
+    "slot": "20261205-1300-shop",
+    "imageProvider": "chatgpt-web",
+    "sourceURL": "https://www.coupang.com/vp/products/9086542609?itemId=18435500826&vendorItemId=85576855625",
+    "issuedURI": "https://link.coupang.com/a/jd32lCv1AO",
+    "coupangChannel": "mangadrop",
+    "productTier": "core",
+    "productName": "진격의 거인 1",
+    "option": "한국어 / 1권 낱권 / 학산문화사 / ISBN 9791134884871",
+    "verifyTokens": [
+      "진격의 거인",
+      "9086542609 - 18435500826",
+      "9791134884871"
+    ]
+  },
+  {
     "slug": "bluelock-1-single-volume-isbn-set-spinoff-check",
     "file": "ops/queue/bluelock-1-single-volume-isbn-set-spinoff-check.md",
     "manuscript": "ops/queue/bluelock-1-single-volume-isbn-set-spinoff-check.md",
@@ -31,36 +62,5 @@
     ],
     "dryRunPassedAt": "2026-12-04T16:32:43Z",
     "dryRunReceipt": "local node/pwsh dry run (claude CLI 20261204-1920 makeup), gate pass"
-  },
-  {
-    "slug": "aot-1-single-volume-isbn-spinoff-novel-check",
-    "file": "ops/queue/aot-1-single-volume-isbn-spinoff-novel-check.md",
-    "manuscript": "ops/queue/aot-1-single-volume-isbn-spinoff-novel-check.md",
-    "evidence": "ops/queue/evidence/aot-1-single-volume-isbn-spinoff-novel-check.md",
-    "images": [
-      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-hero.webp",
-      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-three.webp",
-      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-sets.webp",
-      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-ruler.webp",
-      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-unbox.webp",
-      "ops/queue/images/aot-1-single-volume-isbn-spinoff-novel-check/mg-curtain.webp"
-    ],
-    "preparedAt": "2026-12-05T04:20:00Z",
-    "verifiedAt": "2026-12-05T04:12:00Z",
-    "creatorSessionId": "2026-12-05_H2clxl1drTex2Fpi",
-    "owner": "claude",
-    "slot": "20261205-1300-shop",
-    "imageProvider": "chatgpt-web",
-    "sourceURL": "https://www.coupang.com/vp/products/9086542609?itemId=18435500826&vendorItemId=85576855625",
-    "issuedURI": "https://link.coupang.com/a/jd32lCv1AO",
-    "coupangChannel": "mangadrop",
-    "productTier": "core",
-    "productName": "진격의 거인 1",
-    "option": "한국어 / 1권 낱권 / 학산문화사 / ISBN 9791134884871",
-    "verifyTokens": [
-      "진격의 거인",
-      "9086542609 - 18435500826",
-      "9791134884871"
-    ]
   }
 ]
