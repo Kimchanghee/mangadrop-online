@@ -113,3 +113,4 @@
 
 | doraemon-50th-special-1-booklet-double-cover-check | pick | queued | 도라에몽 50주년 스페셜판 1권, 소책자가 들어 있을까? | SHOP 2026-12-04 13:00 makeup (owner claude); inspected blank-cover photos; productTier core; coupangChannel mangadrop |
 | bluelock-1-single-volume-isbn-set-spinoff-check | pick | queued | 블루 록 1권 낱권, 세트·외전과 어떻게 구분할까요? | SHOP 2026-12-04 19:20 makeup (owner claude); inspected blank-cover photos; productTier core; coupangChannel mangadrop |
+| aot-1-single-volume-isbn-spinoff-novel-check | pick | queued | 진격의 거인 1권 낱권, 외전·소설판과 어떻게 구분할까요? | SHOP 2026-12-05 13:00 (owner claude); six inspected blank-cover chatgpt-web photos; productTier core; coupangChannel mangadrop |

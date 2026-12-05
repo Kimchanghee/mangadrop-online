@@ -1,0 +1,48 @@
+{
+  "slug": "aot-1-single-volume-isbn-spinoff-novel-check",
+  "manuscript": "ops/queue/aot-1-single-volume-isbn-spinoff-novel-check.md",
+  "jobs": [
+    {
+      "name": "mg-hero.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-mgd/mg-hero.png",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-three.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-mgd/mg-three.png",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-sets.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-mgd/mg-sets.png",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-ruler.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-mgd/mg-ruler.png",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-unbox.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-mgd/mg-unbox.png",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    },
+    {
+      "name": "mg-curtain.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-mgd/mg-curtain.png",
+      "width": 1280,
+      "verdict": "accepted_read_file",
+      "provider": "chatgpt-web"
+    }
+  ]
+}
