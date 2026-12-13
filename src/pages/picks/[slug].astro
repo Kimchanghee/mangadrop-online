@@ -6,7 +6,7 @@ import { heroSrcset, HERO_SIZES } from '../../../scripts/lib/thumbs.mjs';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProductCard from '../../components/ProductCard.astro';
-import { metaDescription, allPosts, allGuides, postPath, guidePath, articleLd, faqLd, ymd, disclosureFor, type Post } from '../../lib/content';
+import { metaDescription, allPosts, allGuides, postPath, guidePath, articleLd, productLd, faqLd, ymd, disclosureFor, type Post } from '../../lib/content';
 import { categoryBySlug, providerInfo, site } from '../../site.config';
 
 export async function getStaticPaths() {
@@ -27,7 +27,7 @@ const og = `/og/picks/${d.slug}.png`;
 const guides = (await allGuides()).filter((g) => g.data.category === d.category).slice(0, 3);
 const prov = providerInfo(d.product.provider);
 const disclosure = disclosureFor(post);
-const ld = [articleLd('post', post, path, og), faqLd(d.faq)].filter(Boolean) as Record<string, unknown>[];
+const ld = [articleLd('post', post, path, og), productLd(post, path, og), faqLd(d.faq)].filter(Boolean) as Record<string, unknown>[];
 const crumbs = [ { name: '홈', href: '/' }, { name: cat.name, href: `/category/${cat.slug}/` }, { name: d.title, href: path } ];
 const h2 = headings.filter((h) => h.depth === 2);
 const toc = h2.slice(0, 5).map((h, i) => ({ slug: h.slug, text: d.toc?.[i] ?? h.text.replace(/[?？]\s*$/, '') }));

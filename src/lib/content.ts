@@ -74,6 +74,39 @@ export function articleLd(kind: 'guide' | 'post', e: Guide | Post, path: string,
   };
 }
 
+/**
+ * 상품 글의 Product 구조화 데이터. 가격·별점·재고는 주장하지 않으므로 offers/review 는 넣지 않는다
+ * (게이트가 가격·별점 표기를 금지한다). 이름·이미지·설명·정준 URL 만 적는다.
+ */
+export function productLd(e: Post, path: string, ogImage: string) {
+  const d = e.data;
+  const p = d.product;
+  if (!p?.name) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: p.name,
+    ...(p.optionDetail ? { description: `${p.name} · ${p.optionDetail}` } : {}),
+    image: articleImages(e, ogImage),
+    url: abs(path),
+    isPartOf: { '@id': `${site.url}/#website` },
+  };
+}
+
+/** 카테고리 페이지의 ItemList: 그 카테고리의 글·가이드 순서를 크롤러에게 명시한다. */
+export function itemListLd(items: { name: string; path: string }[], name: string, path: string) {
+  if (!items.length) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name,
+    url: abs(path),
+    numberOfItems: items.length,
+    itemListOrder: 'https://schema.org/ItemListOrderDescending',
+    itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: abs(it.path) })),
+  };
+}
+
 export function faqLd(faq: { q: string; a: string }[]) {
   if (!faq.length) return null;
   return {

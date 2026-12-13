@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { allGuides, allPosts, guidePath, postPath, ymd } from '../../lib/content';
+import { allGuides, allPosts, guidePath, postPath, ymd, itemListLd } from '../../lib/content';
 import { site } from '../../site.config';
 
 export async function getStaticPaths() {
@@ -17,6 +17,12 @@ const title = `${cat.name} 상품 고르는 법과 구매 체크리스트 | ${si
 const description = `${cat.blurb} ${cat.name} 체크리스트 ${guides.length}개와 링크를 확인한 상품 추천 글을 한곳에 모았습니다. 각 글에 출처와 수정일을 표시합니다.`;
 const crumbs = [{ name: '홈', href: '/' }, { name: cat.name, href: path }];
 const ld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url: site.url + path, description }];
+// 그 카테고리에서 지금 읽을 수 있는 글 목록을 ItemList 로 명시(최근 수정 순).
+const listItems = [...posts.map((p) => ({ name: p.data.title, path: postPath(p.data.slug), updated: String(p.data.updated) })),
+  ...guides.map((g) => ({ name: g.data.title, path: guidePath(g.data.slug), updated: String(g.data.updated) }))]
+  .sort((a, b) => b.updated.localeCompare(a.updated));
+const listLd = itemListLd(listItems, `${cat.name} · ${site.name}`, path);
+if (listLd) ld.push(listLd as never);
 ---
 <Base title={title} description={description} path={path} jsonld={ld} crumbs={crumbs} ogImage={`/og/category/${cat.slug}.png`}>
   <div class="wrap section">

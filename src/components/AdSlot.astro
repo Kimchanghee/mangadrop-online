@@ -1,0 +1,32 @@
+---
+// 광고가 켜져 있을 때만 광고 단위를 그린다.
+// site.json 의 adsenseClient 가 빈 문자열이면 이 컴포넌트는 아무 마크업도 남기지 않는다
+// (게이트가 dist에 광고 흔적 0건을 요구하는 상태와 같다).
+import { site } from '../site.config';
+
+interface Props {
+  /** 애드센스 광고 단위 슬롯 ID(data-ad-slot). 새 계정에서 발급받은 값을 넣는다. */
+  slot?: string;
+  format?: string;
+  layout?: string;
+  label?: string;
+}
+const { slot = '', format = 'auto', layout = '', label = '' } = Astro.props;
+const client = site.adsenseClient;
+---
+
+{client && slot && (
+  <aside class="ad-slot" aria-label={label || '광고'}>
+    <ins
+      class="adsbygoogle"
+      style="display:block"
+      data-ad-client={client}
+      data-ad-slot={slot}
+      data-ad-format={format}
+      {...(layout ? { 'data-full-width-responsive': 'true', 'data-ad-layout': layout } : {})}
+    ></ins>
+    <script is:inline>
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+    </script>
+  </aside>
+)}

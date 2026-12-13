@@ -20,6 +20,8 @@ const args = process.argv.slice(2);
 const opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
 const flag = (k) => args.includes(k);
 const KO = site.lang === 'ko';
+// 광고 토글: site.json 의 adsenseClient (빈 문자열이면 광고 미운영).
+const ADSENSE = String(site.adsenseClient || '');
 
 // ---------- rules ----------
 export const RULES = {
@@ -256,7 +258,14 @@ export function gatePage(file, dist, { sitemapLocs, entries }) {
   else if (ogImg.startsWith(site.url) && !existsSync(join(dist, ogImg.slice(site.url.length)))) e(`og:image file missing ${ogImg}`);
   if (!/<meta name="twitter:card"/.test(html)) e('twitter card missing');
   // 2026-12-13: AdSense was removed from the site; no page may carry the account meta, loader or an ad unit.
-  if (/google-adsense-account|pagead2\.googlesyndication\.com|class="adsbygoogle"|class="ad-slot"/.test(html)) e('AdSense meta, loader or ad unit present');
+  // 2026-12-13: 광고는 설정 기반 토글. adsenseClient 가 비면 어떤 페이지에도 흔적이 없어야 하고,
+  // 값이 있으면 모든 페이지에 계정 메타·로더가 있어야 한다(반쯤 배선된 배포를 실패시킨다).
+  if (!ADSENSE) {
+    if (/google-adsense-account|pagead2\.googlesyndication\.com|class="adsbygoogle"|class="ad-slot"/.test(html)) e('AdSense trace present but adsenseClient is empty');
+  } else {
+    if (!html.includes('name="google-adsense-account" content="' + ADSENSE + '"')) e('adsenseClient set but account meta missing');
+    if (!html.includes('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE)) e('adsenseClient set but pagead2 loader missing');
+  }
   // JSON-LD
   const main = (html.match(/<main[\s\S]*<\/main>/) ?? [''])[0];
   const visible = stripTags(main);
@@ -267,7 +276,9 @@ export function gatePage(file, dist, { sitemapLocs, entries }) {
   for (const raw of lds) {
     let ld;
     try { ld = JSON.parse(raw); } catch { e('JSON-LD not valid JSON'); continue; }
-    if (['Review', 'AggregateRating', 'Offer', 'Product'].includes(ld['@type'])) e(`forbidden LD type ${ld['@type']}`);
+    // 상품·가격 주장 금지. Product 는 허용하되 offers/review/aggregateRating 같은 검증 불가한 주장은 금지한다.
+    if (['Review', 'AggregateRating', 'Offer'].includes(ld['@type'])) e(`forbidden LD type ${ld['@type']}`);
+    if (ld['@type'] === 'Product' && Object.keys(ld).some((k) => ['offers', 'review', 'aggregateRating'].includes(k))) e('Product LD carries an offers/review claim');
     if (JSON.stringify(ld).includes('aggregateRating')) e('aggregateRating in LD');
     if (ld['@type'] === 'Article' && ld.headline !== h1) e(`Article headline "${ld.headline}" != h1 "${h1}"`);
     if (ld['@type'] === 'Article' && !ld.dateModified) e('Article without dateModified');
@@ -333,7 +344,12 @@ function siteFiles(dist) {
   const errors = [];
   const need = ['robots.txt', 'sitemap-index.xml', 'sitemap-0.xml', 'llms.txt', 'ads.txt', 'rss.xml', '404.html', `${site.indexNowKey}.txt`];
   for (const f of need) if (!existsSync(join(dist, f))) errors.push(`dist/${f} missing`);
-  if (existsSync(join(dist, 'ads.txt')) && !readFileSync(join(dist, 'ads.txt'), 'utf8').includes('google.com, pub-4490818204529253, DIRECT, f08c47fec0942fa0')) errors.push('ads.txt content wrong');
+  // ads.txt 는 설정(site.adsenseClient)에서 생성된다. 광고가 꺼져 있으면 비어 있어야 한다.
+  if (existsSync(join(dist, 'ads.txt'))) {
+    const content = readFileSync(join(dist, 'ads.txt'), 'utf8');
+    const want = (/^(?:ca-)?(pub-\d{10,20})$/.exec(ADSENSE) ?? [])[1];
+    if (want ? !content.includes(`google.com, ${want}, DIRECT, f08c47fec0942fa0`) : content.trim() !== '') errors.push('ads.txt content wrong');
+  }
   if (existsSync(join(dist, 'robots.txt'))) {
     const r = readFileSync(join(dist, 'robots.txt'), 'utf8');
     if (!r.includes(`Sitemap: ${site.url}/sitemap-index.xml`)) errors.push('robots.txt has no sitemap line');

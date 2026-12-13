@@ -68,6 +68,11 @@ const current = Astro.url.pathname;
   {updated && <meta property="article:modified_time" content={updated} />}
   {site.gscVerification && <meta name="google-site-verification" content={site.gscVerification} />}
   {site.naverVerification && <meta name="naver-site-verification" content={site.naverVerification} />}
+  {/* 새 애드센스(withchcompany) 코드: site.json 의 adsenseClient 가 비어 있으면 한 줄도 출력되지 않는다. */}
+  {site.adsenseClient && <meta name="google-adsense-account" content={site.adsenseClient} />}
+  {site.adsenseClient && (
+    <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`} crossorigin="anonymous"></script>
+  )}
   {allLd.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
 </head>
 <body>
