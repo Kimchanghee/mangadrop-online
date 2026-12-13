@@ -1,6 +1,0 @@
----
-import { site } from "../site.config";
-interface Props { id: string }
-const { id } = Astro.props;
----
-{site.adsEnabled && site.consentReady && <div class="ad-slot" id={`ad-${id}`} role="complementary" aria-label="광고 영역"><span class="ad-slot__label">AD</span></div>}

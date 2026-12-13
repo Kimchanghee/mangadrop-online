@@ -255,7 +255,8 @@ export function gatePage(file, dist, { sitemapLocs, entries }) {
   if (!ogImg) e('og:image missing');
   else if (ogImg.startsWith(site.url) && !existsSync(join(dist, ogImg.slice(site.url.length)))) e(`og:image file missing ${ogImg}`);
   if (!/<meta name="twitter:card"/.test(html)) e('twitter card missing');
-  if (!html.includes('name="google-adsense-account" content="ca-pub-4490818204529253"')) e('adsense account meta missing');
+  // 2026-12-13: AdSense was removed from the site; no page may carry the account meta, loader or an ad unit.
+  if (/google-adsense-account|pagead2\.googlesyndication\.com|class="adsbygoogle"|class="ad-slot"/.test(html)) e('AdSense meta, loader or ad unit present');
   // JSON-LD
   const main = (html.match(/<main[\s\S]*<\/main>/) ?? [''])[0];
   const visible = stripTags(main);

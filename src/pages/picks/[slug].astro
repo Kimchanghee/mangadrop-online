@@ -6,7 +6,6 @@ import { heroSrcset, HERO_SIZES } from '../../../scripts/lib/thumbs.mjs';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProductCard from '../../components/ProductCard.astro';
-import AdSlot from '../../components/AdSlot.astro';
 import { metaDescription, allPosts, allGuides, postPath, guidePath, articleLd, faqLd, ymd, disclosureFor, type Post } from '../../lib/content';
 import { categoryBySlug, providerInfo, site } from '../../site.config';
 
@@ -77,7 +76,6 @@ const shortProv = prov.name.replace(' 파트너스', '');
         <a class="btn btn--wide" href={d.product.url} rel="sponsored nofollow noopener" target="_blank" data-product-link="end">{shortProv}에서 구성 확인하기</a>
         <p class="card__note">옵션·구성·가격은 판매 페이지에서 마지막으로 확인하세요. ({prov.name} 제휴 링크)</p>
       </section>
-      <AdSlot id="pick-end" />
       <section class="sources" data-gate="sources" aria-labelledby="src-h">
         <h2 id="src-h">참고한 자료</h2>
         <ul>{d.sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.title}</a></li>)}</ul>

@@ -66,11 +66,9 @@ const current = Astro.url.pathname;
   <meta name="twitter:image" content={abs(ogImage)} />
   {published && <meta property="article:published_time" content={published} />}
   {updated && <meta property="article:modified_time" content={updated} />}
-  <meta name="google-adsense-account" content={site.adsenseClient} />
   {site.gscVerification && <meta name="google-site-verification" content={site.gscVerification} />}
   {site.naverVerification && <meta name="naver-site-verification" content={site.naverVerification} />}
   {allLd.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
-  {site.adsEnabled && site.consentReady && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`} crossorigin="anonymous"></script>}
 </head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>

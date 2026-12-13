@@ -16,12 +16,10 @@ const links=[...body.matchAll(/\]\(\/guides\/([a-z-]+)\/\)/g)];
 assert.ok(links.length>=2); for(const l of links) assert.ok(slugs.includes(l[1]));
 assert.ok(!fm.product); assert.doesNotMatch(body,/직접 써보니|내돈내산|별점 [0-9]/);
 });
-test('default scripts off and no false CMP claim',()=>{
+test('no AdSense wiring and no false CMP claim',()=>{
 const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8');
-assert.match(read('src/site.config.ts'),/adsEnabled: false/);
-assert.match(read('src/site.config.ts'),/consentReady: false/);
-assert.match(read('src/layouts/Base.astro'),/site.adsEnabled && site.consentReady && <script async/);
-assert.match(read('src/components/AdSlot.astro'),/site.adsEnabled && site.consentReady/);
+assert.doesNotMatch(read('src/site.config.ts'),/adsEnabled|consentReady|adsenseClient/);
+assert.doesNotMatch(read('src/layouts/Base.astro'),/adsbygoogle|google-adsense-account|pagead2/);
+assert.ok(!read('src/pages/privacy.astro').includes('광고 슬롯은 꺼져'));
 assert.match(read('src/pages/privacy.astro'),/인증 광고 동의 관리 플랫폼\(CMP\)이 아닙니다/);
-assert.match(read('scripts/gate.mjs'),/8/);
 });

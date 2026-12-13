@@ -231,8 +231,6 @@ figcaption { font-size: 15px; line-height: 1.6; color: var(--muted); padding-top
 .side-card dd { margin: 0; font-weight: 600; }
 
 /* Reserved ad slot (ads stay off; fixed height avoids CLS if ever enabled) */
-.ad-slot { min-height: 280px; margin: 28px 0; background: var(--paper-2); border: 1px solid var(--rule); }
-.ad-slot__label { font-size: 12px; color: var(--muted); padding: 6px 8px; }
 
 /* Plain text pages */
 .page { max-width: var(--measure); padding: 24px 0 48px; }

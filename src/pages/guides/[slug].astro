@@ -2,7 +2,6 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Checklist from '../../components/Checklist.astro';
-import AdSlot from '../../components/AdSlot.astro';
 import { metaDescription, allGuides, guidePath, articleLd, faqLd, ymd, type Guide } from '../../lib/content';
 import { categoryBySlug, site } from '../../site.config';
 
@@ -38,7 +37,6 @@ const crumbs = [ { name: '홈', href: '/' }, { name: cat.name, href: `/category/
       </section>
       <Checklist items={d.checklist} id={d.slug} />
       <div class="prose" data-gate="body"><Content /></div>
-      <AdSlot id="guide-end" />
       {d.faq.length > 0 && (
         <section class="faq" data-gate="faq" aria-labelledby="faq-h">
           <h2 id="faq-h">자주 묻는 질문</h2>
